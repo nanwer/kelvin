@@ -7,6 +7,7 @@ const ROUTES = [
   { id: 'fans', label: 'Fans' },
   { id: 'lighting', label: 'Lighting' },
   { id: 'profiles', label: 'Profiles' },
+  { id: 'sensors', label: 'Sensors' },
   { id: 'history', label: 'History' },
   { id: 'health', label: 'Health' },
   { id: 'advice', label: 'Advice' },

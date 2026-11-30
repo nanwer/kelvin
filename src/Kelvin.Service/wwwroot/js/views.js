@@ -5,6 +5,7 @@ import {
 import { icon } from './icons.js';
 import { createCurveEditor } from './curve.js';
 import { historyView } from './history.js';
+import { sensorsView } from './sensors.js';
 import {
   thermal, esc, fmtTemp, fmtRpm, fmtPct, clone, same, debounce,
   temperatureSensors, sensorLabel, describeControl,
@@ -153,7 +154,7 @@ function overview(root) {
     <header class="page-head"><div><h1>Overview</h1><p id="ov-sub"></p></div></header>
     <div class="stack" id="ov-banners"></div>
     <section class="panel">
-      <div class="panel-head"><h2>Temperatures</h2><span class="meta">Last 2 minutes · <a href="#/history">Last hour and day</a></span></div>
+      <div class="panel-head"><h2>Temperatures</h2><span class="meta">Last 2 minutes · <a href="#/sensors">All sensors</a> · <a href="#/history">Last hour and day</a></span></div>
       <div class="scale">
         <div class="ruler" id="ov-ruler" role="img" aria-label="Where each temperature sits between 35 and 85 degrees"></div>
         <div class="ruler-labels"><span>35°C cool</span><span>60°C</span><span>85°C hot</span></div>
@@ -1471,6 +1472,7 @@ export const views = {
   fans: fansView,
   lighting: lightingView,
   profiles: profilesView,
+  sensors: sensorsView,
   history: historyView,
   health: healthView,
   advice: adviceView,
